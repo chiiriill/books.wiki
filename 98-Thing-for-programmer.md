@@ -1,1 +1,0 @@
-# 98 Thing For programmer
